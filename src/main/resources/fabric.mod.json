@@ -9,8 +9,8 @@
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/mod/chiseledmod",
-		"sources": "https://github.com/botiivok/chiseled",
-		"issues" : "https://github.com/botiivok/chiseled/issues"
+		"sources": "https://github.com/botiivok/chiseledmod",
+		"issues" : "https://github.com/botiivok/chiseledmod/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/chiseled/icon.png",
@@ -29,8 +29,8 @@
 	"custom": {
 		"modmenu" : {
 			"links": {
-				"modmenu.github_releases": "https://github.com/botiivok/chiseled/releases",
-				"modmenu.modrinth": "https://modrinth.com/mod/chiseledmod"
+				"modmenu.modrinth": "https://modrinth.com/mod/chiseledmod",
+				"modmenu.github_releases": "https://github.com/botiivok/chiseledmod/releases"
 			}
 		}
 	},
