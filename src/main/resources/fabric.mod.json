@@ -3,13 +3,14 @@
 	"id": "chiseled",
 	"version": "${version}",
 	"name": "Chiseled",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "placeholder description",
 	"authors": [
-		"Me!"
+		"BotiiMods"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/mod/chiseledmod",
+		"sources": "https://github.com/botiivok/chiseled",
+		"issues" : "https://github.com/botiivok/chiseled/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/chiseled/icon.png",
@@ -24,6 +25,14 @@
 		"fabric-datagen": [
 			"net.chiseled.client.ChiseledDataGenerator"
 		]
+	},
+	"custom": {
+		"modmenu" : {
+			"links": {
+				"modmenu.github_releases": "https://github.com/botiivok/chiseled/releases",
+				"modmenu.modrinth": "https://modrinth.com/mod/chiseledmod"
+			}
+		}
 	},
 	"mixins": [
 		"chiseled.mixins.json",
