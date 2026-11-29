@@ -1,3 +1,7 @@
-# Chiseled
+![Chiseled](/.github/logo.png)
 
-placeholder
+Placholder description :p
+
+## License
+
+Chiseled is licensed under the [MIT License](/LICENSE).
