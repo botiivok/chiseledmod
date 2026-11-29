@@ -1,13 +1,13 @@
 {
   "type": "minecraft:crafting_shaped",
-  "group": "has_stone",
+  "group": "stone_shelf",
   "pattern": [
-    "AAA",
+    "###",
     "   ",
-    "AAA"
+    "###"
   ],
   "key": {
-    "A": "minecraft:stone"
+    "#": "minecraft:stone"
   },
   "result": {
     "count": 6,
