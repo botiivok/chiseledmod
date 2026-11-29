@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "has_stone",
+  "pattern": [
+    "AAA",
+    "   ",
+    "AAA"
+  ],
+  "key": {
+    "A": "minecraft:stone"
+  },
+  "result": {
+    "count": 6,
+    "id": "chiseled:stone_shelf"
+  }
+}
