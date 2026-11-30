@@ -45,9 +45,27 @@ public class ModBlocks {
                     .strength(1.5f, 6.0f)
     );
 
+    public static final Block DEEPSLATE_SHELF = register(
+            ModBlockItemIds.DEEPSLATE_SHELF,
+            StoneShelfBlock::new,
+            BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.DEEPSLATE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DEEPSLATE)
+                    .requiresCorrectToolForDrops()
+                    .strength(3f, 6.0f)
+    );
+
     public static void initialize() {
+        final Block BEFORE = Blocks.LECTERN;
+        final Block[] SHELVES = {
+                STONE_SHELF,
+                DEEPSLATE_SHELF
+        };
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register((creativeTab) -> {
-            creativeTab.insertBefore(Blocks.LECTERN.asItem(), ModBlocks.STONE_SHELF.asItem());
+            for (Block shelf : SHELVES) {
+                creativeTab.insertBefore(BEFORE.asItem(), shelf.asItem());
+            }
         });
     }
 }

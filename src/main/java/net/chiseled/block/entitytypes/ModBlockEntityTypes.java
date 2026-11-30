@@ -21,6 +21,7 @@ public class ModBlockEntityTypes {
     public static final BlockEntityType<StoneShelfBlockEntity> STONE_SHELF = register(
             ModBlockEntityTypeIds.STONE_SHELF,
             StoneShelfBlockEntity::new,
-            ModBlocks.STONE_SHELF
+            ModBlocks.STONE_SHELF,
+            ModBlocks.DEEPSLATE_SHELF
     );
 }

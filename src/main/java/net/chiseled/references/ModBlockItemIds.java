@@ -11,4 +11,5 @@ public class ModBlockItemIds {
     }
 
     public static final BlockItemId STONE_SHELF = create("stone_shelf");
+    public static final BlockItemId DEEPSLATE_SHELF = create("deepslate_shelf");
 }
