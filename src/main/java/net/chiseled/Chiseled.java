@@ -11,15 +11,17 @@ public class Chiseled implements ModInitializer {
 	public static final String MOD_ID = "chiseled";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
+	public static Identifier id(String path) {
+		return Identifier.fromNamespaceAndPath(MOD_ID, path);
+	}
+
 	@Override
 	public void onInitialize() {
 		LOGGER.info("Hai :3");
 
+		LOGGER.info("Initializing ModBlocks...");
 		ModBlocks.initialize();
+		LOGGER.info("Initializing ModBlockEntityTypes...");
 		ModBlockEntityTypes.initialize();
-	}
-
-	public static Identifier id(String path) {
-		return Identifier.fromNamespaceAndPath(MOD_ID, path);
 	}
 }

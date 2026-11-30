@@ -1,5 +1,6 @@
 package net.chiseled.block;
 
+import net.chiseled.Chiseled;
 import net.chiseled.references.ModBlockItemIds;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
@@ -23,6 +24,7 @@ public class ModBlocks {
     // Register Block
     private static Block register(ResourceKey<Block> id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
         Block block = blockFactory.apply(properties.setId(id));
+        Chiseled.LOGGER.info("Registering Block {}", block.getName().getString());
         return Registry.register(BuiltInRegistries.BLOCK, id, block);
     }
 
@@ -30,6 +32,7 @@ public class ModBlocks {
     private static Block register(BlockItemId id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
         Block block = register(id.block(), blockFactory, properties);
         BlockItem blockItem = new BlockItem(block, new Item.Properties().useBlockDescriptionPrefix().setId(id.item()));
+        Chiseled.LOGGER.info("Registering BlockItem {}", block.getName().getString());
         Registry.register(BuiltInRegistries.ITEM, id.item(), blockItem);
         return block;
     }
@@ -42,7 +45,7 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.BASEDRUM)
                     .sound(SoundType.STONE)
                     .requiresCorrectToolForDrops()
-                    .strength(1.5f, 6.0f)
+                    .strength(1.5f, 6)
     );
 
     public static final Block DEEPSLATE_SHELF = register(
@@ -53,7 +56,7 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.BASEDRUM)
                     .sound(SoundType.DEEPSLATE)
                     .requiresCorrectToolForDrops()
-                    .strength(3f, 6.0f)
+                    .strength(3, 6)
     );
 
     public static void initialize() {

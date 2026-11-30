@@ -43,9 +43,9 @@ public class StoneShelfBlock extends BaseEntityBlock implements SelectableSlotCo
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     private static final Map<Direction, VoxelShape> SHAPES = Shapes.rotateHorizontal(
             Shapes.or(
-                    Block.box(0.0, 12.0, 11.0, 16.0, 16.0, 13.0),
-                    Block.box(0.0, 0.0, 13.0, 16.0, 16.0, 16.0F),
-                    Block.box(0.0, 0.0, 11.0, 16.0, 4.0, 13.0)
+                    Block.box(0, 12, 11, 16, 16, 13),
+                    Block.box(0, 0, 13, 16, 16, 16),
+                    Block.box(0, 0, 11, 16, 4, 13)
             )
     );
 
@@ -145,7 +145,7 @@ public class StoneShelfBlock extends BaseEntityBlock implements SelectableSlotCo
     }
 
     private void playSound(final LevelAccessor level, final BlockPos pos, final SoundEvent sound) {
-        level.playSound(null, pos, sound, SoundSource.BLOCKS, 1.0f, 1.0f);
+        level.playSound(null, pos, sound, SoundSource.BLOCKS, 1, 1);
     }
 
     protected @NullMarked FluidState getFluidState(final BlockState state) {
