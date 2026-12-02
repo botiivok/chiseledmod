@@ -1,6 +1,8 @@
 {
   "values": [
     "chiseled:stone_shelf",
-    "chiseled:deepslate_shelf"
+    "chiseled:deepslate_shelf",
+    "chiseled:chiseled_stone_shelf",
+    "chiseled:chiseled_deepslate_shelf"
   ]
 }

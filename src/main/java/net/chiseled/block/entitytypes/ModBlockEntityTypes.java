@@ -22,6 +22,8 @@ public class ModBlockEntityTypes {
             ModBlockEntityTypeIds.STONE_SHELF,
             StoneShelfBlockEntity::new,
             ModBlocks.STONE_SHELF,
-            ModBlocks.DEEPSLATE_SHELF
+            ModBlocks.DEEPSLATE_SHELF,
+            ModBlocks.CHISELED_STONE_SHELF,
+            ModBlocks.CHISELED_DEEPSLATE_SHELF
     );
 }

@@ -1,4 +1,6 @@
 {
   "block.chiseled.stone_shelf": "Kőpolc",
-  "block.chiseled.deepslate_shelf": "Mélypalapolc"
+  "block.chiseled.deepslate_shelf": "Mélypalapolc",
+  "block.chiseled.chiseled_stone_shelf": "Csiszolt Kőpolc",
+  "block.chiseled.chiseled_deepslate_shelf": "Csiszolt Mélypalapolc"
 }

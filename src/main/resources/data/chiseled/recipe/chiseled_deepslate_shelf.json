@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stone_shelf",
+  "pattern": [
+    "###",
+    "   ",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:deepslate_bricks"
+  },
+  "result": {
+    "count": 6,
+    "id": "chiseled:chiseled_deepslate_shelf"
+  }
+}

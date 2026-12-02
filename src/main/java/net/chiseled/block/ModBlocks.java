@@ -59,11 +59,35 @@ public class ModBlocks {
                     .strength(3, 6)
     );
 
+    public static final Block CHISELED_STONE_SHELF = register(
+            ModBlockItemIds.CHISELED_STONE_SHELF,
+            StoneShelfBlock::new,
+            BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.STONE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.STONE)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5f, 6)
+    );
+
+    public static final Block CHISELED_DEEPSLATE_SHELF = register(
+            ModBlockItemIds.CHISELED_DEEPSLATE_SHELF,
+            StoneShelfBlock::new,
+            BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.DEEPSLATE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.DEEPSLATE_BRICKS)
+                    .requiresCorrectToolForDrops()
+                    .strength(3.5f, 6)
+    );
+
     public static void initialize() {
         final Block BEFORE = Blocks.LECTERN;
         final Block[] SHELVES = {
                 STONE_SHELF,
-                DEEPSLATE_SHELF
+                CHISELED_STONE_SHELF,
+                DEEPSLATE_SHELF,
+                CHISELED_DEEPSLATE_SHELF,
         };
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register((creativeTab) -> {
             for (Block shelf : SHELVES) {

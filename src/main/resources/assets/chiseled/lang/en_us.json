@@ -1,4 +1,6 @@
 {
   "block.chiseled.stone_shelf": "Stone Shelf",
-  "block.chiseled.deepslate_shelf": "Deepslate Shelf"
+  "block.chiseled.deepslate_shelf": "Deepslate Shelf",
+  "block.chiseled.chiseled_stone_shelf": "Chiseled Stone Shelf",
+  "block.chiseled.chiseled_deepslate_shelf": "Chiseled Deepslate Shelf"
 }
