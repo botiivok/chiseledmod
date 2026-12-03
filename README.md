@@ -1,6 +1,36 @@
-![Chiseled](/.github/logo.png)
+<p align="center">
+    <img src="/.github/logo.png"  alt="Chiseled" width="60%">
+</p>
 
-Placholder description :p
+> [!IMPORTANT]
+> This mod is still heavily in development.\
+> If you encounter any bugs or issues, please refer to [Bug Reports](#bug-reports).
+
+## Summary
+
+Silly Minecraft mod to improve building with stone :>
+
+**Table of Contents:**
+1. [Contents](#contents)
+2. [Bug Reports](#bug-reports)
+3. [License](#license)
+
+## Contents
+
+*Chiseled* aims to make building with stone easier in Minecraft, by adding stone variants to more wooden blocks. (e.g. shelves)\
+The mod currently contains the following blocks:
+
+- Stone Shelf
+- Deepslate Shelf
+- Chiseled Stone Shelf
+- Chiseled Deepslate Shelf
+
+## Bug Reports
+
+Encounter any bugs? Report them at the [Issues](/issues) page!
+
+Please describe the issue, the expected behaviour, and provide reproduction steps and/or screenshots,
+if you think theyre necessary.
 
 ## License
 
