@@ -21,7 +21,10 @@ public class Chiseled implements ModInitializer {
 
 		LOGGER.info("Initializing ModBlocks...");
 		ModBlocks.initialize();
+
 		LOGGER.info("Initializing ModBlockEntityTypes...");
 		ModBlockEntityTypes.initialize();
+
+		LOGGER.info("Initialization finished ^_^");
 	}
 }
