@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="/.github/logo.png"  alt="Chiseled" width="60%">
+    <img src="/.github/logo.png"  alt="Chiseled" width="70%">
 </p>
 
 > [!IMPORTANT]
@@ -24,6 +24,8 @@ The mod currently contains the following blocks:
 - Deepslate Shelf
 - Chiseled Stone Shelf
 - Chiseled Deepslate Shelf
+
+...And I'm planning on addin' a lot more ^_^
 
 ## Bug Reports
 
