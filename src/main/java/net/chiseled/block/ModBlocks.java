@@ -2,6 +2,7 @@ package net.chiseled.block;
 
 import net.chiseled.Chiseled;
 import net.chiseled.references.ModBlockItemIds;
+import net.chiseled.utils.StringUtil;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -24,7 +25,7 @@ public class ModBlocks {
     // Register Block
     private static Block register(ResourceKey<Block> id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
         Block block = blockFactory.apply(properties.setId(id));
-        Chiseled.LOGGER.info("Registering Block {}", block.getName().getString());
+        Chiseled.LOGGER.info("Registering Block '{}'", StringUtil.getString(block));
         return Registry.register(BuiltInRegistries.BLOCK, id, block);
     }
 
@@ -32,7 +33,7 @@ public class ModBlocks {
     private static Block register(BlockItemId id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
         Block block = register(id.block(), blockFactory, properties);
         BlockItem blockItem = new BlockItem(block, new Item.Properties().useBlockDescriptionPrefix().setId(id.item()));
-        Chiseled.LOGGER.info("Registering BlockItem {}", block.getName().getString());
+        Chiseled.LOGGER.info("Registering BlockItem '{}'", StringUtil.getString(block));
         Registry.register(BuiltInRegistries.ITEM, id.item(), blockItem);
         return block;
     }

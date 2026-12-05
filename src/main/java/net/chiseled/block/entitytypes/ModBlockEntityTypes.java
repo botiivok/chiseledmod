@@ -1,7 +1,9 @@
 package net.chiseled.block.entitytypes;
 
+import net.chiseled.Chiseled;
 import net.chiseled.block.ModBlocks;
 import net.chiseled.block.entity.StoneShelfBlockEntity;
+import net.chiseled.utils.StringUtil;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
@@ -15,6 +17,7 @@ public class ModBlockEntityTypes {
     public static void initialize() {}
 
     private static <T extends BlockEntity> BlockEntityType<T> register(final ResourceKey<BlockEntityType<?>> key, final BlockEntityType.BlockEntitySupplier<? extends T> factory, final Block... validBlocks) {
+        Chiseled.LOGGER.info("Registering BlockEntityType '{}'", StringUtil.getString(key));
         return Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, key, new BlockEntityType<>(factory, Set.of(validBlocks)));
     }
 
