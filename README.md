@@ -11,11 +11,11 @@
 Silly Minecraft mod to improve building with stone :>
 
 **Table of Contents:**
-1. [Contents](#contents)
+1. [About](#about)
 2. [Bug Reports](#bug-reports)
 3. [License](#license)
 
-## Contents
+## About
 
 *Chiseled* aims to make building with stone easier in Minecraft, by adding stone variants to more wooden blocks. (e.g. shelves)\
 The mod currently contains the following blocks:
@@ -29,7 +29,7 @@ The mod currently contains the following blocks:
 
 ## Bug Reports
 
-Encounter any bugs? Report them at the [Issues](/issues) page!
+Encounter any bugs? Report them at the [Issues](https://github.com/botiivok/chiseledmod/issues) page!
 
 Please describe the issue, the expected behaviour, and provide reproduction steps and/or screenshots,
 if you think theyre necessary.
