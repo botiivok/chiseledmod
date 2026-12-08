@@ -13,7 +13,7 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
@@ -44,7 +44,7 @@ public class ModBlocks {
             BlockBehaviour.Properties.of()
                     .mapColor(MapColor.STONE)
                     .instrument(NoteBlockInstrument.BASEDRUM)
-                    .sound(SoundType.STONE)
+                    .sound(BlockSoundSets.STONE)
                     .requiresCorrectToolForDrops()
                     .strength(1.5f, 6)
     );
@@ -55,7 +55,7 @@ public class ModBlocks {
             BlockBehaviour.Properties.of()
                     .mapColor(MapColor.DEEPSLATE)
                     .instrument(NoteBlockInstrument.BASEDRUM)
-                    .sound(SoundType.DEEPSLATE)
+                    .sound(BlockSoundSets.DEEPSLATE)
                     .requiresCorrectToolForDrops()
                     .strength(3, 6)
     );
@@ -66,7 +66,7 @@ public class ModBlocks {
             BlockBehaviour.Properties.of()
                     .mapColor(MapColor.STONE)
                     .instrument(NoteBlockInstrument.BASEDRUM)
-                    .sound(SoundType.STONE)
+                    .sound(BlockSoundSets.STONE)
                     .requiresCorrectToolForDrops()
                     .strength(1.5f, 6)
     );
@@ -77,7 +77,7 @@ public class ModBlocks {
             BlockBehaviour.Properties.of()
                     .mapColor(MapColor.DEEPSLATE)
                     .instrument(NoteBlockInstrument.BASEDRUM)
-                    .sound(SoundType.DEEPSLATE_BRICKS)
+                    .sound(BlockSoundSets.DEEPSLATE_BRICKS)
                     .requiresCorrectToolForDrops()
                     .strength(3.5f, 6)
     );

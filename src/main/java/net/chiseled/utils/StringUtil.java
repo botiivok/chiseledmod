@@ -2,6 +2,7 @@ package net.chiseled.utils;
 
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 
 public class StringUtil {
     public static String getString(Block block) {

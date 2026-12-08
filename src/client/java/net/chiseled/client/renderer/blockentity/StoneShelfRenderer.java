@@ -28,7 +28,7 @@ public class StoneShelfRenderer implements BlockEntityRenderer<StoneShelfBlockEn
     private final ItemModelResolver itemModelResolver;
 
     public StoneShelfRenderer(final BlockEntityRendererProvider.Context context) {
-        this.itemModelResolver = context.itemModelResolver();
+        itemModelResolver = context.itemModelResolver();
     }
 
     public @NullMarked ShelfRenderState createRenderState() {
@@ -46,7 +46,7 @@ public class StoneShelfRenderer implements BlockEntityRenderer<StoneShelfBlockEn
             ItemStack itemStack = items.get(slot);
             if (!itemStack.isEmpty()) {
                 ItemStackRenderState itemStackRenderState = new ItemStackRenderState();
-                this.itemModelResolver.updateForTopItem(itemStackRenderState, itemStack, ItemDisplayContext.ON_SHELF, blockEntity.level(), blockEntity, seed + slot);
+                itemModelResolver.updateForTopItem(itemStackRenderState, itemStack, ItemDisplayContext.ON_SHELF, blockEntity.level(), blockEntity, seed + slot);
                 state.items[slot] = itemStackRenderState;
             }
         }
