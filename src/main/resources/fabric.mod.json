@@ -1,50 +1,50 @@
 {
-	"schemaVersion": 1,
-	"id": "chiseled",
-	"version": "${version}",
-	"name": "Chiseled",
-	"description": "placeholder description",
-	"authors": [
-		"BotiiMods"
-	],
-	"contact": {
-		"homepage": "https://modrinth.com/mod/chiseledmod",
-		"sources": "https://github.com/botiivok/chiseledmod",
-		"issues" : "https://github.com/botiivok/chiseledmod/issues"
-	},
-	"license": "MIT",
-	"icon": "assets/chiseled/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"net.chiseled.Chiseled"
-		],
-		"client": [
-			"net.chiseled.client.ChiseledClient"
-		],
-		"fabric-datagen": [
-			"net.chiseled.client.ChiseledDataGenerator"
-		]
-	},
-	"custom": {
-		"modmenu" : {
-			"links": {
-				"modmenu.modrinth": "https://modrinth.com/mod/chiseledmod",
-				"modmenu.github_releases": "https://github.com/botiivok/chiseledmod/releases"
-			}
-		}
-	},
-	"mixins": [
-		"chiseled.mixins.json",
-		{
-			"config": "chiseled.client.mixins.json",
-			"environment": "client"
-		}
-	],
-	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3",
-		"java": ">=25",
-		"fabric-api": "*"
-	}
+    "schemaVersion": 1,
+    "id": "chiseled",
+    "version": "${version}",
+    "name": "Chiseled",
+    "description": "placeholder description",
+    "authors": [
+        "BotiiMods"
+    ],
+    "contact": {
+        "homepage": "https://modrinth.com/mod/chiseledmod",
+        "sources": "https://github.com/botiivok/chiseledmod",
+        "issues" : "https://github.com/botiivok/chiseledmod/issues"
+    },
+    "license": "MIT",
+    "icon": "assets/chiseled/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "net.chiseled.Chiseled"
+        ],
+        "client": [
+            "net.chiseled.client.ChiseledClient"
+        ],
+        "fabric-datagen": [
+            "net.chiseled.client.ChiseledDataGenerator"
+        ]
+    },
+    "custom": {
+        "modmenu" : {
+            "links": {
+                "modmenu.modrinth": "https://modrinth.com/mod/chiseledmod",
+                "modmenu.github_releases": "https://github.com/botiivok/chiseledmod/releases"
+            }
+        }
+    },
+    "mixins": [
+        "chiseled.mixins.json",
+        {
+            "config": "chiseled.client.mixins.json",
+            "environment": "client"
+        }
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.5",
+        "minecraft": "~26.3",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
 }
