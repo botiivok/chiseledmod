@@ -13,7 +13,7 @@ public class ModBlockEntityRenderers {
             String name,
             BlockEntityType<? extends T> type,
             BlockEntityRendererProvider<T, S> renderer
-    ){
+    ) {
         Chiseled.LOGGER.info("Registering BlockEntityRenderer '{}:{}'", Chiseled.MOD_ID, name);
         BlockEntityRenderers.register(type, renderer);
     }

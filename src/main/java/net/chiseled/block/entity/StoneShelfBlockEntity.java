@@ -3,10 +3,7 @@ package net.chiseled.block.entity;
 import com.mojang.logging.LogUtils;
 import net.chiseled.block.StoneShelfBlock;
 import net.chiseled.block.entitytypes.ModBlockEntityTypes;
-import net.minecraft.core.BlockPos;
-import net.minecraft.core.Holder;
-import net.minecraft.core.HolderLookup;
-import net.minecraft.core.NonNullList;
+import net.minecraft.core.*;
 import net.minecraft.core.component.DataComponentGetter;
 import net.minecraft.core.component.DataComponentMap;
 import net.minecraft.core.component.DataComponents;
@@ -87,7 +84,9 @@ public class StoneShelfBlockEntity extends BlockEntity implements ListBackedCont
 
     public void setChanged(final Holder.@Nullable Reference<GameEvent> event) {
         super.setChanged();
-        if (level == null) { return; }
+        if (level == null) {
+            return;
+        }
         if (event != null) {
             level.gameEvent(event, worldPosition, Context.of(getBlockState()));
         }
@@ -110,7 +109,7 @@ public class StoneShelfBlockEntity extends BlockEntity implements ListBackedCont
         components.set(DataComponents.CONTAINER, ItemContainerContents.fromItems(items));
     }
 
-    public @Nullable Level level() {
+    public @NullMarked Level level() {
         return level;
     }
 
@@ -119,7 +118,7 @@ public class StoneShelfBlockEntity extends BlockEntity implements ListBackedCont
     }
 
     public float getVisualRotationYInDegrees() {
-        return (getBlockState().getValue(StoneShelfBlock.FACING)).getOpposite().toYRot();
+        return getBlockState().getValue(StoneShelfBlock.FACING).getOpposite().toYRot();
     }
 
     public boolean getAlignItemsToBottom() {
