@@ -11,17 +11,16 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 
 public class ModBlockEntityRenderers {
+    private static final WritableRegistry<BlockEntityRendererProvider<?, ?>> REGISTRY
+            = (WritableRegistry<BlockEntityRendererProvider<?, ?>>) BuiltInClientRegistries.BLOCK_ENTITY_RENDERER;
+
     private static <T extends BlockEntity, S extends BlockEntityRenderState> void register(
-            final String name,
-            final BlockEntityType<? extends T> type,
-            final BlockEntityRendererProvider<T, S> renderer
+            String name,
+            BlockEntityType<? extends T> type,
+            BlockEntityRendererProvider<T, S> renderer
     ) {
         Chiseled.LOGGER.info("Registering BlockEntityRenderer '{}:{}'", Chiseled.MOD_ID, name);
-        BlockEntityRenderers.register(
-                (WritableRegistry<BlockEntityRendererProvider<?, ?>>) BuiltInClientRegistries.BLOCK_ENTITY_RENDERER,
-                type,
-                renderer
-        );
+        BlockEntityRenderers.register(REGISTRY, type, renderer);
     }
 
     public static void initialize() {
