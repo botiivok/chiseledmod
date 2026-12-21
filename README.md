@@ -9,7 +9,7 @@
 ## Summary
 
 Silly Minecraft mod to improve building with stone :>\
-**Supported Versions:** 26.3 - 26.4
+**Supported Versions:** 26.3 - 26.4.1
 
 **Table of Contents:**
 1. [About](#about)
